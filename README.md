@@ -58,3 +58,17 @@ VPS 拉镜像起容器（host 127.0.0.1:5310）→ `https://hjumper.xiangru.uk`�
 ```bash
 "D:/qiand-life/3-resources/8-ego/software/godot/Godot_v4.7-stable_win64_console.exe" --headless --path . --export-release "Web" _work/build-web/index.html
 ```
+
+## 配套书籍及章节映射
+
+> 同一案例仓后续接入其他书籍时，在此节下新增书籍小节。
+
+### 书一《Harness 工程：Codex 智能游戏开发入门》
+
+- 书稿定位：xr-know-022，第 10 章正文代码块挂本仓 `source=` 锚点
+- 配套版本：`v0.1.4-20261120`（registry 冻结 tag，代码以此为准）
+
+| 章 | 章题 | 对应源文件 |
+| :--- | :--- | :--- |
+| 10 | 平台跳跃 | `scripts/select_view.gd` + `scripts/game_view.gd` + `scripts/kinematics.gd` + `scripts/checkpoints.gd` + `scripts/main.gd` + `scripts/result_view.gd` + `scripts/scorebook.gd` + `scripts/file_storage.gd` + `scripts/level_contract.gd` + `scripts/themes.gd` + `scripts/reachability.gd` + `scripts/runtime_asserts.gd` + `scripts/particles_pool.gd` |
+

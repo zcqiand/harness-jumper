@@ -1,0 +1,93 @@
+{
+  "round": 1,
+  "dry_run": false,
+  "codex_skipped": false,
+  "infra_fail": false,
+  "workdir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\ch10jump\\impl-r1",
+  "workdir_kept": true,
+  "start": "2026-11-23T15:06:11",
+  "end": "2026-11-23T15:36:25",
+  "duration_sec": 1814.1,
+  "codex_sec": 1802.2,
+  "build_sec": 10.1,
+  "judge_sec": 1.7,
+  "codex_exit": 0,
+  "codex_version": "codex-cli 0.171.0",
+  "build_ok": true,
+  "build_exit": 0,
+  "godot_version": "4.7.stable.official.5b4e0cb0f",
+  "judge_cmd": "Godot_v4.7-stable_win64_console.exe --headless --path . --script res://tests/test_runner.gd",
+  "levels": {
+    "render_ok": true,
+    "structure_ok": true,
+    "behavior_ok": true
+  },
+  "passed": true,
+  "category": "通过（③全绿）",
+  "judge_collection_error": null,
+  "judge_exit": 0,
+  "suites": {
+    "res://tests/test_asserts.gd": {
+      "checks": 13,
+      "failed": 0
+    },
+    "res://tests/test_checkpoints.gd": {
+      "checks": 17,
+      "failed": 0
+    },
+    "res://tests/test_contract.gd": {
+      "checks": 23,
+      "failed": 0
+    },
+    "res://tests/test_game_smoke.gd": {
+      "checks": 18,
+      "failed": 0
+    },
+    "res://tests/test_kinematics.gd": {
+      "checks": 28,
+      "failed": 0
+    },
+    "res://tests/test_levels.gd": {
+      "checks": 26,
+      "failed": 0
+    },
+    "res://tests/test_loop_smoke.gd": {
+      "checks": 33,
+      "failed": 0
+    },
+    "res://tests/test_pool.gd": {
+      "checks": 11,
+      "failed": 0
+    },
+    "res://tests/test_reachability.gd": {
+      "checks": 18,
+      "failed": 0
+    },
+    "res://tests/test_scorebook.gd": {
+      "checks": 30,
+      "failed": 0
+    },
+    "res://tests/test_smoke.gd": {
+      "checks": 2,
+      "failed": 0
+    }
+  },
+  "total_checks": 219,
+  "fail_labels": [],
+  "all_pass_line": "ALL PASS (11 suites, 219 checks)",
+  "tests": {
+    "free fall 60 frames位移=0.5*g*t^2": "passed",
+    "input_x=1 60 frames vx=move_speed": "passed",
+    "apply_jump vy=-420": "passed",
+    "find_landing hits platform 0": "passed",
+    "check_peak 89.9 within cap": "passed",
+    "check_landing 653 off platform": "passed",
+    "out-of-order violation counted": "passed",
+    "respawn latest activated = points[1]": "passed",
+    "池空 acquire → -1": "passed",
+    "双释放 free 不重复入队": "passed",
+    "unknown theme -> unknown-theme": "passed",
+    "jump_001 certifies reachable": "passed",
+    "moon_001 gravity=160": "passed"
+  }
+}
