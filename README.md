@@ -1,5 +1,7 @@
 # harness-jumper
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 书《Harness 工程：Codex 智能游戏开发入门》（xr-know-022）配套仓——Godot 平台跳跃游戏。
 
 | 字段 | 值 |
