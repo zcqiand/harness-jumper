@@ -1,0 +1,308 @@
+{
+  "_schema": "code-suite-handoff v1",
+  "_note": "写书的事实底，非逐字引用源。book 引用该 tag 的终态文件(带 source=)；此清单供作者对账建造顺序。",
+  "project": "harness-jumper",
+  "tag": "v0.1.4-20261120",
+  "stack": "generic",
+  "gate_proof": {
+    "tag": "v0.1.4-20261120",
+    "checked_at": "2026-11-20T06:53:07+00:00",
+    "verified": true,
+    "all_green": true,
+    "method": "gate.py --all",
+    "gate_command": "D:\\qiand-life\\1-projects\\xr-code-suite\\scripts\\gate.py -p harness-jumper"
+  },
+  "function_tree": [
+    {
+      "fn_id": "M01.F01.I01",
+      "name": "选关屏与认证出卡",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F01.I02",
+      "name": "拒载关卡红字报因",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F01.I03",
+      "name": "点击卡片进图",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "name": "选关卡 PB 时间读取",
+      "type": "查询",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "name": "游戏屏页面",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "name": "运动学纯函数模块",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I02",
+      "name": "输入轴与跳跃沿",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I03",
+      "name": "落地判定与尘土粒子",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "name": "检查点按序状态机",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F03.I02",
+      "name": "坠落出界重生",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F04.I01",
+      "name": "finished 接收与成绩落账",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F04.I02",
+      "name": "Esc 放弃回选关",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F04.I03",
+      "name": "触 goal 通关广播",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "name": "结算屏页面",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I02",
+      "name": "认证徽章与违例红字",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I03",
+      "name": "再战与回选关按钮",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "name": "PB 单槽落账",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I02",
+      "name": "新纪录判定高亮",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I03",
+      "name": "本地持久档读写",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "name": "关卡契约校验与归一",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I02",
+      "name": "主题色板真源",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "name": "可达性判定器",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I02",
+      "name": "运行时断言",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "name": "尘土粒子池借还",
+      "type": "接口",
+      "status": "已上线"
+    }
+  ],
+  "trace": [],
+  "source_index": [
+    {
+      "fn_id": "M01.F01.I01",
+      "source_paths": [
+        "scripts\\select_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M01.F01.I02",
+      "source_paths": [
+        "scripts\\select_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M01.F01.I03",
+      "source_paths": [
+        "scripts\\select_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "source_paths": [
+        "scripts\\select_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "source_paths": [
+        "scripts\\game_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "source_paths": [
+        "scripts\\kinematics.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I02",
+      "source_paths": [
+        "scripts\\game_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I03",
+      "source_paths": [
+        "scripts\\game_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "source_paths": [
+        "scripts\\checkpoints.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F03.I02",
+      "source_paths": [
+        "scripts\\game_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F04.I01",
+      "source_paths": [
+        "scripts\\main.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F04.I02",
+      "source_paths": [
+        "scripts\\main.gd"
+      ]
+    },
+    {
+      "fn_id": "M02.F04.I03",
+      "source_paths": [
+        "scripts\\game_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "source_paths": [
+        "scripts\\result_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I02",
+      "source_paths": [
+        "scripts\\result_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I03",
+      "source_paths": [
+        "scripts\\result_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "source_paths": [
+        "scripts\\scorebook.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F02.I02",
+      "source_paths": [
+        "scripts\\result_view.gd"
+      ]
+    },
+    {
+      "fn_id": "M03.F02.I03",
+      "source_paths": [
+        "scripts\\file_storage.gd"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "source_paths": [
+        "scripts\\level_contract.gd"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I02",
+      "source_paths": [
+        "scripts\\themes.gd"
+      ]
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "source_paths": [
+        "scripts\\reachability.gd"
+      ]
+    },
+    {
+      "fn_id": "M04.F02.I02",
+      "source_paths": [
+        "scripts\\runtime_asserts.gd"
+      ]
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "source_paths": [
+        "scripts\\particles_pool.gd"
+      ]
+    }
+  ]
+}
